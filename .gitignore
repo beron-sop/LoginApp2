@@ -1,0 +1,26 @@
+# Create .gitignore with standard Android/Gradle ignores
+echo "# Gradle files
+.gradle/
+build/
+*/build/
+*.iml
+.idea/
+local.properties
+
+.cxx/
+.externalNativeBuild/
+
+.DS_Store" > .gitignore
+
+git init
+
+git add .
+
+git commit -m "Initial commit - LoginApp2 with .gitignore"
+
+git remote add origin https://github.com/beron-sop/LoginApp.git
+
+git branch -M main
+
+# Push to GitHub
+git push -u origin main

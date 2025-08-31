@@ -1,0 +1,10 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Base.Theme.LoginApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Ensure status bar is visible -->
+        <item name="android:windowFullscreen">false</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+    </style>
+
+    <style name="Theme.LoginApp" parent="Base.Theme.LoginApp" />
+</resources>

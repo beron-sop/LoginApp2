@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <!-- Solid purple background -->
+    <solid android:color="#6A1B9A"/>
+
+    <!-- Sharper corners (almost square) -->
+    <corners android:radius="0dp"/>  <!-- fully sharp corners -->
+
+</shape>
